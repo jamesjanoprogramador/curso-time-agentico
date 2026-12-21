@@ -1,17 +1,34 @@
 // ============================================================
 // CONFIGURAÇÃO DO CHECKOUT
 // TEMPORÁRIO: botões levam para o WhatsApp (lista de espera).
-// Quando criar o produto na Hotmart/Kiwify/Eduzz, troque por esse link:
-// const CHECKOUT_URL = "https://pay.kiwify.com.br/SEU-LINK-REAL";
+// Quando criar os produtos na Hotmart/Kiwify/Eduzz, troque os links abaixo.
 // ============================================================
-const CHECKOUT_URL =
-  "https://wa.me/5585988587576?text=" +
-  encodeURIComponent("Olá! Quero entrar na lista de espera do curso Time Agêntico na Prática.");
+const WHATSAPP_NUMBER = "5585988587576";
+
+const CHECKOUT_LINKS = {
+  "time-agentico": "",
+  "java-ia": "",
+  "mobile-ia": "",
+  "mcp-pratica": "",
+  combo: "",
+};
+
+function getCheckoutUrl(courseKey, courseTitle) {
+  if (courseKey && CHECKOUT_LINKS[courseKey]) {
+    return CHECKOUT_LINKS[courseKey];
+  }
+  const msg = courseTitle
+    ? `Olá! Quero entrar na lista de espera do curso: ${courseTitle}.`
+    : "Olá! Quero entrar na lista de espera dos cursos de Engenharia com IA.";
+  return `https://wa.me/${WHATSAPP_NUMBER}?text=${encodeURIComponent(msg)}`;
+}
 
 document.addEventListener("DOMContentLoaded", () => {
   // Atualiza todos os botões de checkout
   document.querySelectorAll(".js-checkout").forEach((btn) => {
-    btn.setAttribute("href", CHECKOUT_URL);
+    const key = btn.dataset.course || "time-agentico";
+    const title = btn.dataset.title || document.title.split("—")[0].trim();
+    btn.setAttribute("href", getCheckoutUrl(key, title));
     btn.setAttribute("target", "_blank");
     btn.setAttribute("rel", "noopener noreferrer");
   });

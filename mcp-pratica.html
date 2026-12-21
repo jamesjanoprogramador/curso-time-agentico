@@ -1,0 +1,213 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>MCP na Prática: Conectando IA a Jira, Git e APIs — Time Agêntico.dev</title>
+  <meta name="description" content="Aprenda a configurar e criar servidores MCP (Model Context Protocol) seguros para conectar seus agentes de IA ao Jira, Confluence, GitLab, GitHub, bancos e APIs internas." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="topbar">
+    <div class="container topbar-inner">
+      <span class="topbar-badge">CURSO MCP</span>
+      <span>Lista de espera aberta · O padrão que conecta agentes ao mundo real</span>
+    </div>
+  </div>
+
+  <header class="header">
+    <div class="container header-inner">
+      <a href="index.html" class="brand">
+        <span class="brand-dot"></span>
+        <span>Time Agêntico<strong>.dev</strong></span>
+      </a>
+      <nav class="nav">
+        <a href="index.html">← Todos os cursos</a>
+        <a href="#para-quem">Para quem é</a>
+        <a href="#conteudo">Conteúdo</a>
+        <a href="#oferta">Oferta</a>
+      </nav>
+      <a href="#oferta" class="btn btn-sm btn-primary">Entrar na lista</a>
+    </div>
+  </header>
+
+  <section class="hero">
+    <div class="container hero-grid">
+      <div class="hero-copy">
+        <div class="eyebrow">Model Context Protocol · Integração Segura</div>
+        <h1><span>MCP na Prática</span>: Conectando IA a Jira, Git, Bancos e APIs</h1>
+        <p class="hero-sub">
+          Chega de copiar e colar cards, logs e diffs no chat. Aprenda a <strong>configurar e desenvolver seus próprios servidores MCP</strong>
+          para integrar agentes de IA ao Jira, Confluence, GitLab/GitHub, PostgreSQL e APIs corporativas com segurança e controle de acesso.
+        </p>
+        <div class="hero-actions">
+          <a href="#oferta" class="btn btn-lg btn-primary">Quero garantir minha vaga</a>
+          <a href="#conteudo" class="btn btn-lg btn-ghost">Ver módulos</a>
+        </div>
+        <div class="hero-metrics">
+          <div class="metric">
+            <strong>Jira &amp; Git</strong>
+            <span>leitura e ação seguras</span>
+          </div>
+          <div class="metric">
+            <strong>Seu MCP</strong>
+            <span>crie do zero em TS/Java</span>
+          </div>
+          <div class="metric">
+            <strong>Governança</strong>
+            <span>zero token versionado</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="hero-visual">
+        <div class="workflow-card">
+          <div class="workflow-header">
+            <span class="dot red"></span>
+            <span class="dot yellow"></span>
+            <span class="dot green"></span>
+            <span class="workflow-title">mcp-servers.json</span>
+          </div>
+          <div class="workflow-body">
+            <div class="step done">
+              <span class="step-tag">01 · Jira &amp; Confluence</span>
+              <p>Agentes leem cards, comentários e documentação técnica direto da fonte.</p>
+            </div>
+            <div class="step done">
+              <span class="step-tag">02 · GitLab &amp; GitHub</span>
+              <p>Inspeção de MRs, diffs, pipelines e histórico sem sair da IDE.</p>
+            </div>
+            <div class="step done">
+              <span class="step-tag">03 · Servidor MCP Próprio</span>
+              <p>Exponha APIs internas e consultas somente leitura para sua squad.</p>
+            </div>
+            <div class="step done">
+              <span class="step-tag">04 · Segurança Corporativa</span>
+              <p>Variáveis de ambiente, escopo mínimo e confirmação humana em escritas.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="para-quem" class="section section-alt">
+    <div class="container">
+      <div class="section-head">
+        <h2>Para quem é este curso</h2>
+        <p>Para quem quer dar "mãos e olhos" aos agentes de IA sem abrir brechas de segurança na empresa.</p>
+      </div>
+      <div class="cards-3">
+        <div class="card">
+          <div class="card-icon">01</div>
+          <h3>Desenvolvedores &amp; Tech Leads</h3>
+          <p>Que querem integrar agentes na IDE ao Jira, GitLab e ferramentas internas do time.</p>
+        </div>
+        <div class="card">
+          <div class="card-icon">02</div>
+          <h3>Engenheiros de Plataforma</h3>
+          <p>Que precisam criar servidores MCP internos padronizados para várias squads.</p>
+        </div>
+        <div class="card">
+          <div class="card-icon">03</div>
+          <h3>Consultores de TI</h3>
+          <p>Que querem entregar automações agênticas conectadas ao ecossistema real do cliente.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="conteudo" class="section">
+    <div class="container">
+      <div class="section-head">
+        <h2>Grade curricular</h2>
+        <p>4 módulos diretos ao ponto, da configuração pronta ao seu próprio servidor MCP.</p>
+      </div>
+      <div class="accordion">
+        <div class="acc-item open">
+          <button class="acc-trigger" type="button">
+            <span><strong>Módulo 1</strong> · Arquitetura do Model Context Protocol (MCP)</span>
+            <span class="acc-plus">−</span>
+          </button>
+          <div class="acc-panel">
+            <ul>
+              <li>Tools, Resources e Prompts: como o protocolo funciona por baixo dos panos</li>
+              <li>Transportes stdio e HTTP/SSE e onde usar cada um</li>
+            </ul>
+          </div>
+        </div>
+        <div class="acc-item">
+          <button class="acc-trigger" type="button">
+            <span><strong>Módulo 2</strong> · Conectando Jira, Confluence, GitLab e GitHub</span>
+            <span class="acc-plus">+</span>
+          </button>
+          <div class="acc-panel">
+            <ul>
+              <li>Configuração segura no VS Code e IDEs compatíveis sem versionar tokens</li>
+              <li>Padrão de leitura por padrão e confirmação humana em operações de escrita</li>
+            </ul>
+          </div>
+        </div>
+        <div class="acc-item">
+          <button class="acc-trigger" type="button">
+            <span><strong>Módulo 3</strong> · Construindo seu Próprio Servidor MCP</span>
+            <span class="acc-plus">+</span>
+          </button>
+          <div class="acc-panel">
+            <ul>
+              <li>Criando um servidor MCP para consultar APIs internas e banco de dados</li>
+              <li>Validação de schemas, tratamento de erros e logs auditáveis</li>
+            </ul>
+          </div>
+        </div>
+        <div class="acc-item">
+          <button class="acc-trigger" type="button">
+            <span><strong>Módulo 4</strong> · Segurança, Distribuição e Uso na Squad</span>
+            <span class="acc-plus">+</span>
+          </button>
+          <div class="acc-panel">
+            <ul>
+              <li>Permissões mínimas, proteção de dados sensíveis e auditoria</li>
+              <li>Como empacotar e distribuir MCPs para o time inteiro</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="oferta" class="section section-alt">
+    <div class="container">
+      <div class="pricing-card">
+        <div class="pricing-left">
+          <div class="eyebrow">Turma de lançamento</div>
+          <h2>MCP na Prática: Conectando IA a Jira, Git e APIs</h2>
+          <ul class="pricing-list">
+            <li>4 módulos práticos + templates de servidores MCP prontos</li>
+            <li>Guias de configuração segura para Jira, GitLab e GitHub</li>
+            <li>Atualizações inclusas + Certificado</li>
+            <li>Garantia incondicional de 7 dias</li>
+          </ul>
+        </div>
+        <div class="pricing-right">
+          <div class="price-old">De R$ 497,00</div>
+          <div class="price-main"><span>12x de</span> R$ 29,90</div>
+          <div class="price-cash">ou R$ 297,00 à vista · Lista de espera aberta</div>
+          <a href="#" class="btn btn-lg btn-primary btn-block js-checkout" data-course="mcp-pratica" data-title="MCP na Prática">Entrar na lista de espera</a>
+          <p class="secure-note">Atendimento direto no WhatsApp · Sem compromisso</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <footer class="footer">
+    <div class="container">
+      <p>© <span id="year"></span> Time Agêntico.dev · James Jano. <a href="index.html" style="color:var(--accent)">Ver todos os cursos</a></p>
+    </div>
+  </footer>
+  <script src="script.js"></script>
+</body>
+</html>

@@ -3,359 +3,208 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Time Agêntico na Prática — Desenvolvimento com Agentes de IA no Trabalho</title>
-  <meta name="description" content="Aprenda a montar e operar um time agêntico no seu ambiente de trabalho real: do card ao Merge Request com agentes especializados, MCP, skills e testes automatizados." />
+  <title>Time Agêntico.dev — Cursos Práticos de Engenharia de Software com IA</title>
+  <meta name="description" content="Trilha completa de cursos práticos com James Jano: Time Agêntico com Orquestrador, Java & Spring Boot com IA Avançada, Aplicativos Móveis com IA e MCP na Prática." />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
   <link rel="stylesheet" href="styles.css" />
 </head>
 <body>
-  <!-- Barra superior -->
   <div class="topbar">
     <div class="container topbar-inner">
-      <span class="topbar-badge">NOVA TURMA</span>
-      <span>Condição especial de lançamento · Acesso imediato + atualizações inclusas</span>
+      <span class="topbar-badge">ACADEMIA</span>
+      <span>Trilha completa de Engenharia com IA · Lista de espera aberta com condição especial</span>
     </div>
   </div>
 
-  <!-- Navegação -->
   <header class="header">
     <div class="container header-inner">
-      <a href="#" class="brand">
+      <a href="index.html" class="brand">
         <span class="brand-dot"></span>
         <span>Time Agêntico<strong>.dev</strong></span>
       </a>
       <nav class="nav">
-        <a href="#orquestrador">Orquestrador</a>
-        <a href="#para-quem">Para quem é</a>
-        <a href="#conteudo">Conteúdo</a>
-        <a href="#bonus">Bônus</a>
+        <a href="#cursos">Cursos</a>
+        <a href="#combo">Combo</a>
+        <a href="#instrutor">Instrutor</a>
         <a href="#faq">FAQ</a>
       </nav>
-      <a href="#oferta" class="btn btn-sm btn-primary">Quero minha vaga</a>
+      <a href="#cursos" class="btn btn-sm btn-primary">Ver cursos</a>
     </div>
   </header>
 
-  <!-- Hero -->
-  <section class="hero">
-    <div class="container hero-grid">
-      <div class="hero-copy">
-        <div class="eyebrow">Curso prático para devs, tech leads e times de engenharia</div>
-        <h1>Domine o <span>Desenvolvimento com Time Agêntico</span> no seu ambiente de trabalho</h1>
-        <p class="hero-sub">
-          Pare de usar IA só como autocomplete. Aprenda a estruturar <strong>agentes especializados por papel</strong>
-          (PO, Refinador, Arquiteto, Dev, QA e Revisor de MR) e, principalmente, o <strong>orquestrador</strong>
-          que coordena todos eles — conectados ao seu Jira, Git e código real, com governança e ganho real de velocidade na sprint.
-        </p>
-        <div class="hero-actions">
-          <a href="#oferta" class="btn btn-lg btn-primary">Garantir acesso agora</a>
-          <a href="#conteudo" class="btn btn-lg btn-ghost">Ver grade completa</a>
-        </div>
-        <div class="hero-metrics">
-          <div class="metric">
-            <strong>1 orquestrador</strong>
-            <span>coordenando 6 agentes</span>
-          </div>
-          <div class="metric">
-            <strong>Do Card ao MR</strong>
-            <span>fluxo real de engenharia</span>
-          </div>
-          <div class="metric">
-            <strong>100% prático</strong>
-            <span>templates e kits prontos</span>
-          </div>
-        </div>
-      </div>
-
-      <div class="hero-visual">
-        <div class="workflow-card">
-          <div class="workflow-header">
-            <span class="dot red"></span>
-            <span class="dot yellow"></span>
-            <span class="dot green"></span>
-            <span class="workflow-title">pipeline-time-agentico.flow</span>
-            <span class="sim-status" id="sim-status"><span class="pulse"></span>executando</span>
-          </div>
-          <div class="workflow-body">
-            <div class="step step-orchestrator" data-step="0">
-              <span class="step-tag">00 · Orquestrador</span>
-              <span class="step-state"></span>
-              <p>Classifica a demanda, escolhe o fluxo e coordena cada agente com gates e aprovação humana.</p>
-            </div>
-            <div class="step" data-step="1">
-              <span class="step-tag">01 · PO Agent</span>
-              <span class="step-state"></span>
-              <p>Transforma ideia/dor em história INVEST com critérios de aceite.</p>
-            </div>
-            <div class="step" data-step="2">
-              <span class="step-tag">02 · Refinador</span>
-              <span class="step-state"></span>
-              <p>Mapeia bordas de negócio, riscos, perguntas e estimativa P/M/G.</p>
-            </div>
-            <div class="step" data-step="3">
-              <span class="step-tag">03 · Arquiteto</span>
-              <span class="step-state"></span>
-              <p>Gera plano técnico multi-repo, contratos e impacto antes do código.</p>
-            </div>
-            <div class="step" data-step="4">
-              <span class="step-tag">04 · Dev + QA Agents</span>
-              <span class="step-state"></span>
-              <p>Implementa no padrão do time e gera testes unitários/integrados.</p>
-            </div>
-            <div class="step" data-step="5">
-              <span class="step-tag">05 · Revisor de MR</span>
-              <span class="step-state"></span>
-              <p>Audita diff × card × checklist antes da revisão humana.</p>
-            </div>
-
-            <div class="sim-progress"><div class="sim-progress-bar" id="sim-bar"></div></div>
-
-            <div class="sim-terminal" id="sim-terminal" aria-live="polite"></div>
-          </div>
-        </div>
+  <section class="hub-hero">
+    <div class="container">
+      <div class="eyebrow">Cursos práticos para desenvolvedores e tech leads</div>
+      <h1>Domine <span>Engenharia de Software com IA</span> no ambiente real de trabalho</h1>
+      <p class="hero-sub">
+        Quatro formações diretas ao ponto — sem enrolação e sem hype — para você construir times agênticos com orquestrador,
+        sistemas Java com IA avançada, aplicativos móveis e integrações MCP seguras.
+      </p>
+      <div class="hero-actions">
+        <a href="#cursos" class="btn btn-lg btn-primary">Explorar os 4 cursos</a>
+        <a href="#combo" class="btn btn-lg btn-ghost">Ver Combo Completo</a>
       </div>
     </div>
   </section>
 
-  <!-- Dor vs Transformação -->
-  <section class="section section-alt">
+  <!-- Catálogo dos 4 cursos -->
+  <section id="cursos" class="section section-alt">
     <div class="container">
       <div class="section-head">
-        <h2>Por que a maioria dos devs ainda não extrai 10% do potencial da IA?</h2>
-        <p>Usar chat solto gera código inconsistente, retrabalho no code review e zero padronização no time.</p>
+        <h2>Escolha sua formação</h2>
+        <p>Cada curso tem foco 100% prático, templates prontos e aplicação imediata no dia a dia.</p>
       </div>
-      <div class="compare-grid">
-        <div class="card card-pain">
-          <h3>Sem Time Agêntico</h3>
-          <ul>
-            <li>Prompts longos repetidos do zero a cada tarefa</li>
-            <li>IA ignora arquitetura, regras de negócio e padrões do repo</li>
-            <li>Código gerado passa sem testes e estoura no MR</li>
-            <li>Difícil de escalar para o resto da squad com segurança</li>
+
+      <div class="courses-grid">
+        <!-- Curso 1 -->
+        <article class="course-card featured">
+          <div>
+            <div class="course-meta">
+              <span class="tag">Mais procurado</span>
+              <span class="course-level">6 módulos · Do Card ao MR</span>
+            </div>
+            <h3>Time Agêntico na Prática (com Orquestrador)</h3>
+            <p>
+              Estruture agentes por papel (PO, Refinador, Arquiteto, Dev, QA, Revisor) e o orquestrador
+              que coordena tudo com gates e aprovação humana.
+            </p>
+            <ul class="course-topics">
+              <li>Orquestrador com classificação, estado e gates</li>
+              <li>AGENTS.md, Constituição, Skills e governança</li>
+              <li>Fluxo completo do Card ao Merge Request</li>
+            </ul>
+          </div>
+          <div class="course-footer">
+            <div class="course-price">
+              <strong>12x de R$ 39,90</strong>
+              <span>ou R$ 397,00 à vista</span>
+            </div>
+            <div class="course-btns">
+              <a href="time-agentico.html" class="btn btn-sm btn-primary">Ver detalhes</a>
+            </div>
+          </div>
+        </article>
+
+        <!-- Curso 2 -->
+        <article class="course-card">
+          <div>
+            <div class="course-meta">
+              <span class="tag">Back-end Enterprise</span>
+              <span class="course-level">5 módulos · Java 21 + Spring AI</span>
+            </div>
+            <h3>Desenvolvimento Java &amp; Spring Boot com IA Avançada</h3>
+            <p>
+              Construa serviços Java com IA em produção: Spring AI, RAG com PostgreSQL/pgvector,
+              Function Calling (Tools), guardrails, testes e observabilidade.
+            </p>
+            <ul class="course-topics">
+              <li>Spring AI com Structured Output e modelos locais/cloud</li>
+              <li>RAG real com pgvector e citações verificáveis</li>
+              <li>Tools, JUnit, controle de custo e Grafana</li>
+            </ul>
+          </div>
+          <div class="course-footer">
+            <div class="course-price">
+              <strong>12x de R$ 39,90</strong>
+              <span>ou R$ 397,00 à vista</span>
+            </div>
+            <div class="course-btns">
+              <a href="java-ia.html" class="btn btn-sm btn-primary">Ver detalhes</a>
+            </div>
+          </div>
+        </article>
+
+        <!-- Curso 3 -->
+        <article class="course-card">
+          <div>
+            <div class="course-meta">
+              <span class="tag">Android &amp; iOS</span>
+              <span class="course-level">5 módulos · Do zero às lojas</span>
+            </div>
+            <h3>Desenvolvimento de Aplicativos Móveis com IA</h3>
+            <p>
+              Crie, teste e publique apps profissionais para Android e iOS acelerando telas,
+              integração com APIs, autenticação e recursos nativos com IA.
+            </p>
+            <ul class="course-topics">
+              <li>Arquitetura mobile, navegação e offline-first</li>
+              <li>Login seguro (JWT/OAuth2), push e câmera</li>
+              <li>Build assinado e publicação na Play Store e App Store</li>
+            </ul>
+          </div>
+          <div class="course-footer">
+            <div class="course-price">
+              <strong>12x de R$ 39,90</strong>
+              <span>ou R$ 397,00 à vista</span>
+            </div>
+            <div class="course-btns">
+              <a href="mobile-ia.html" class="btn btn-sm btn-primary">Ver detalhes</a>
+            </div>
+          </div>
+        </article>
+
+        <!-- Curso 4 -->
+        <article class="course-card">
+          <div>
+            <div class="course-meta">
+              <span class="tag">Integrações</span>
+              <span class="course-level">4 módulos · Model Context Protocol</span>
+            </div>
+            <h3>MCP na Prática: Conectando IA a Jira, Git e APIs</h3>
+            <p>
+              Configure e desenvolva seus próprios servidores MCP seguros para integrar agentes
+              ao Jira, Confluence, GitLab/GitHub, bancos e APIs corporativas.
+            </p>
+            <ul class="course-topics">
+              <li>Jira, Confluence, GitLab e GitHub sem versionar tokens</li>
+              <li>Criação do seu próprio servidor MCP do zero</li>
+              <li>Permissões mínimas e confirmação humana em escritas</li>
+            </ul>
+          </div>
+          <div class="course-footer">
+            <div class="course-price">
+              <strong>12x de R$ 29,90</strong>
+              <span>ou R$ 297,00 à vista</span>
+            </div>
+            <div class="course-btns">
+              <a href="mcp-pratica.html" class="btn btn-sm btn-primary">Ver detalhes</a>
+            </div>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- Combo -->
+  <section id="combo" class="section">
+    <div class="container">
+      <div class="pricing-card">
+        <div class="pricing-left">
+          <div class="eyebrow">Melhor custo-benefício</div>
+          <h2>Combo Trilha Completa (4 Cursos)</h2>
+          <ul class="pricing-list">
+            <li>Time Agêntico na Prática (com Orquestrador)</li>
+            <li>Desenvolvimento Java &amp; Spring Boot com IA Avançada</li>
+            <li>Desenvolvimento de Aplicativos Móveis com IA</li>
+            <li>MCP na Prática: Conectando IA a Jira, Git e APIs</li>
+            <li>Todos os templates, bônus, atualizações e garantia de 7 dias</li>
           </ul>
         </div>
-        <div class="card card-gain">
-          <h3>Com Time Agêntico</h3>
-          <ul>
-            <li>Agentes com papéis claros, limites e regras versionadas no repo</li>
-            <li>Integração direta via MCP com Jira, Confluence, GitLab/GitHub</li>
-            <li>Grafo de conhecimento e skills reutilizáveis para toda a squad</li>
-            <li>Entregas mais previsíveis, menos retrabalho e sprints mais rápidas</li>
-          </ul>
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <!-- O segredo: Orquestrador -->
-  <section id="orquestrador" class="section">
-    <div class="container orchestrator-grid">
-      <div>
-        <div class="eyebrow">O diferencial que quase ninguém ensina</div>
-        <h2 class="orchestrator-title">Criar agentes é o básico. <span>O segredo está no orquestrador.</span></h2>
-        <p class="orchestrator-lead">
-          Hoje qualquer tutorial ensina a criar um agente. Mas sem um orquestrador, quem coordena tudo é você:
-          escolhe o agente, copia a saída de um para o outro, lembra o que falta e descobre o erro só no MR.
-          O orquestrador é o <strong>tech lead do seu time agêntico</strong> — e é nele que está o ganho de verdade.
-        </p>
-        <a href="#oferta" class="btn btn-lg btn-primary">Quero aprender a criar o meu</a>
-      </div>
-
-      <div class="orchestrator-list">
-        <div class="orch-item">
-          <span class="orch-num">1</span>
-          <div>
-            <h3>Classifica a demanda</h3>
-            <p>Ideia, card, bug pontual ou pergunta: cada uma segue o fluxo certo, sem desperdício.</p>
-          </div>
-        </div>
-        <div class="orch-item">
-          <span class="orch-num">2</span>
-          <div>
-            <h3>Roteia com contexto enxuto</h3>
-            <p>Passa a cada agente só o que ele precisa: card, plano e critérios. Sem copiar e colar.</p>
-          </div>
-        </div>
-        <div class="orch-item">
-          <span class="orch-num">3</span>
-          <div>
-            <h3>Valida cada etapa com gates</h3>
-            <p>Saída incompleta volta para o agente. Nada avança sem cumprir o contrato mínimo.</p>
-          </div>
-        </div>
-        <div class="orch-item">
-          <span class="orch-num">4</span>
-          <div>
-            <h3>Para nos pontos de aprovação humana</h3>
-            <p>Velocidade onde dá, controle onde importa: refinamento, plano, testes e qualquer escrita externa.</p>
-          </div>
-        </div>
-        <div class="orch-item">
-          <span class="orch-num">5</span>
-          <div>
-            <h3>Guarda o estado e trata falhas</h3>
-            <p>Retoma de onde parou, tenta de novo com o erro em mãos e escala para você quando precisa.</p>
-          </div>
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <!-- Para quem é -->
-  <section id="para-quem" class="section section-alt">
-    <div class="container">
-      <div class="section-head">
-        <h2>Para quem é este curso</h2>
-        <p>Desenhado para quem trabalha com software em produção e precisa de resultado real no dia a dia.</p>
-      </div>
-      <div class="cards-3">
-        <div class="card">
-          <div class="card-icon">01</div>
-          <h3>Desenvolvedores Pleno e Sênior</h3>
-          <p>Que querem sair do uso básico de copilots e multiplicar capacidade de entrega com qualidade e testes.</p>
-        </div>
-        <div class="card">
-          <div class="card-icon">02</div>
-          <h3>Tech Leads e Arquitetos</h3>
-          <p>Que precisam padronizar o uso de IA na squad, criar governança, checklists e acelerar onboarding.</p>
-        </div>
-        <div class="card">
-          <div class="card-icon">03</div>
-          <h3>Consultores e Engenheiros de Produto</h3>
-          <p>Que querem se destacar em grandes clientes entregando plataformas e automações agênticas do zero.</p>
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <!-- Grade Curricular -->
-  <section id="conteudo" class="section">
-    <div class="container">
-      <div class="section-head">
-        <h2>O que você vai construir módulo por módulo</h2>
-        <p>Do zero ao seu próprio kit agêntico rodando no ambiente corporativo.</p>
-      </div>
-
-      <div class="accordion" id="curriculum">
-        <div class="acc-item open">
-          <button class="acc-trigger" type="button">
-            <span><strong>Módulo 1</strong> · Fundamentos de Engenharia Agêntica no Trabalho</span>
-            <span class="acc-plus">−</span>
-          </button>
-          <div class="acc-panel">
-            <ul>
-              <li>Diferença entre prompt solto, copilot e time agêntico</li>
-              <li>Arquitetura de instruções: AGENTS.md, Constituição, Regras e Limites</li>
-              <li>Segurança corporativa: dados sensíveis, zero vazamento e aprovação humana</li>
-            </ul>
-          </div>
-        </div>
-
-        <div class="acc-item">
-          <button class="acc-trigger" type="button">
-            <span><strong>Módulo 2</strong> · Desenhando seus Agentes por Papel</span>
-            <span class="acc-plus">+</span>
-          </button>
-          <div class="acc-panel">
-            <ul>
-              <li>Especialista de Domínio, Product Owner, Refinador e Arquiteto</li>
-              <li>Agente de QA/Testes a partir de critérios de aceite (Dado/Quando/Então)</li>
-              <li>Revisor de MR automatizado com checklist do time</li>
-            </ul>
-          </div>
-        </div>
-
-        <div class="acc-item acc-featured">
-          <button class="acc-trigger" type="button">
-            <span><strong>Módulo 3</strong> · O Orquestrador: onde está o segredo <em class="acc-badge">Diferencial</em></span>
-            <span class="acc-plus">+</span>
-          </button>
-          <div class="acc-panel">
-            <ul>
-              <li>Por que agentes sem orquestrador não escalam no time</li>
-              <li>Anatomia: classificação, roteamento, estado, gates, aprovação humana e tratamento de falhas</li>
-              <li>Escrevendo a ficha completa do seu orquestrador (modelo pronto)</li>
-              <li>Padrões avançados: subagentes em paralelo, contexto enxuto e orquestradores por contexto</li>
-            </ul>
-          </div>
-        </div>
-
-        <div class="acc-item">
-          <button class="acc-trigger" type="button">
-            <span><strong>Módulo 4</strong> · Skills, MCP e Grafo de Conhecimento</span>
-            <span class="acc-plus">+</span>
-          </button>
-          <div class="acc-panel">
-            <ul>
-              <li>Como criar Skills reutilizáveis para tarefas recorrentes da squad</li>
-              <li>Conectando MCP com Jira, Confluence, GitLab e GitHub sem versionar tokens</li>
-              <li>Mapeamento de repositórios e contexto multi-repo sem estourar janela</li>
-            </ul>
-          </div>
-        </div>
-
-        <div class="acc-item">
-          <button class="acc-trigger" type="button">
-            <span><strong>Módulo 5</strong> · Fluxo Completo na Prática: Do Card ao MR</span>
-            <span class="acc-plus">+</span>
-          </button>
-          <div class="acc-panel">
-            <ul>
-              <li>Executando a demanda inteira com um único comando ao orquestrador</li>
-              <li>Refinamento real de demanda + plano técnico passo a passo</li>
-              <li>Implementação assistida + geração de testes unitários e integrados</li>
-              <li>Revisão de diff, ajuste fino e abertura de MR no padrão da empresa</li>
-            </ul>
-          </div>
-        </div>
-
-        <div class="acc-item">
-          <button class="acc-trigger" type="button">
-            <span><strong>Módulo 6</strong> · Adoção na Squad e Apresentação para Liderança</span>
-            <span class="acc-plus">+</span>
-          </button>
-          <div class="acc-panel">
-            <ul>
-              <li>Como instalar o kit no time em minutos (scripts e onboarding)</li>
-              <li>Métricas de impacto: redução de tempo de sprint e retrabalho</li>
-              <li>Como apresentar o case para gestores e executivos</li>
-            </ul>
-          </div>
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <!-- Bônus -->
-  <section id="bonus" class="section section-alt">
-    <div class="container">
-      <div class="section-head">
-        <h2>Bônus inclusos na sua inscrição</h2>
-        <p>Tudo pronto para você copiar, adaptar e colocar para rodar no dia seguinte.</p>
-      </div>
-      <div class="cards-3">
-        <div class="card card-bonus">
-          <span class="tag">Bônus 01</span>
-          <h3>Kit Agêntico Completo (Templates)</h3>
-          <p>Arquivos prontos de agentes, skills, checklist de MR, template de história e scripts de instalação.</p>
-        </div>
-        <div class="card card-bonus">
-          <span class="tag">Bônus 02</span>
-          <h3>Guia Prático de MCP Corporativo</h3>
-          <p>Configuração segura para Jira, Confluence e GitLab/GitHub com foco em leitura e confirmação antes de escrita.</p>
-        </div>
-        <div class="card card-bonus">
-          <span class="tag">Bônus 03</span>
-          <h3>Playbook de Testes com Agente</h3>
-          <p>Matriz critério → cenário → teste automatizado para elevar cobertura sem travar a entrega.</p>
+        <div class="pricing-right">
+          <div class="price-old">De R$ 1.488,00</div>
+          <div class="price-main"><span>12x de</span> R$ 89,90</div>
+          <div class="price-cash">ou R$ 897,00 à vista · Lista de espera aberta</div>
+          <a href="#" class="btn btn-lg btn-primary btn-block js-checkout" data-course="combo" data-title="Combo Trilha Completa (4 Cursos)">Quero o Combo Completo</a>
+          <p class="secure-note">Atendimento direto no WhatsApp · Condição de pré-venda</p>
         </div>
       </div>
     </div>
   </section>
 
   <!-- Instrutor -->
-  <section class="section">
+  <section id="instrutor" class="section section-alt">
     <div class="container instructor-box">
       <div class="instructor-avatar">JJ</div>
       <div>
@@ -364,94 +213,54 @@
         <p class="instructor-role">Senior Full Stack Engineer &amp; Tech Lead · 13+ anos em sistemas corporativos de alta criticidade</p>
         <p>
           Atua há mais de uma década em grandes operações de seguros, finanças, saúde e setor público.
-          Criador de fluxos e kits de agentes de IA aplicados em ambiente real de trabalho — do refinamento do card
-          ao Merge Request e testes automatizados — com impacto direto em velocidade de sprint e adoção por times de engenharia.
+          Especialista em Java/Spring Boot, arquitetura full stack, aplicativos móveis e engenharia com agentes de IA
+          aplicada em ambiente real de trabalho.
         </p>
       </div>
     </div>
   </section>
 
-  <!-- Oferta / Checkout -->
-  <section id="oferta" class="section">
-    <div class="container">
-      <div class="pricing-card">
-        <div class="pricing-left">
-          <div class="eyebrow">Oferta de lançamento</div>
-          <h2>Entre agora para o Time Agêntico na Prática</h2>
-          <ul class="pricing-list">
-            <li>Acesso completo aos 6 módulos práticos, incluindo o Orquestrador</li>
-            <li>Todos os 3 bônus (Kit de Agentes + Guia MCP + Playbook de Testes)</li>
-            <li>Atualizações futuras inclusas</li>
-            <li>Certificado de conclusão</li>
-            <li>Garantia incondicional de 7 dias</li>
-          </ul>
-        </div>
-        <div class="pricing-right">
-          <div class="price-old">De R$ 697,00</div>
-          <div class="price-main"><span>12x de</span> R$ 39,90</div>
-          <div class="price-cash">ou R$ 397,00 à vista no Pix ou cartão</div>
-          <a href="#" class="btn btn-lg btn-primary btn-block js-checkout">Quero garantir minha vaga</a>
-          <p class="secure-note">Pagamento 100% seguro · Acesso imediato por e-mail</p>
-        </div>
-      </div>
-    </div>
-  </section>
-
   <!-- FAQ -->
-  <section id="faq" class="section section-alt">
+  <section id="faq" class="section">
     <div class="container">
       <div class="section-head">
         <h2>Perguntas frequentes</h2>
       </div>
-      <div class="accordion" id="faq-list">
+      <div class="accordion">
         <div class="acc-item">
           <button class="acc-trigger" type="button">
-            <span>Funciona com GitHub Copilot, Cursor ou outras IDEs?</span>
+            <span>Posso comprar apenas um curso ou precisa ser o combo?</span>
             <span class="acc-plus">+</span>
           </button>
           <div class="acc-panel">
-            <p>Sim. A arquitetura de agentes, regras, skills e MCP ensinada no curso é portável e funciona tanto no VS Code com GitHub Copilot quanto no Cursor e ferramentas compatíveis.</p>
+            <p>Você pode escolher qualquer curso individualmente ou levar os 4 juntos no Combo Trilha Completa com desconto.</p>
           </div>
         </div>
-
         <div class="acc-item">
           <button class="acc-trigger" type="button">
-            <span>Posso aplicar na minha empresa com segurança?</span>
+            <span>Como funciona a lista de espera pelo WhatsApp?</span>
             <span class="acc-plus">+</span>
           </button>
           <div class="acc-panel">
-            <p>Sim. O curso tem foco forte em governança: nunca versionar tokens, modo leitura por padrão, confirmação explícita antes de alterar Jira/MR e proteção de dados sensíveis.</p>
+            <p>Ao clicar no botão, você fala direto comigo no WhatsApp para garantir prioridade na abertura da turma e condição de lançamento.</p>
           </div>
         </div>
-
         <div class="acc-item">
           <button class="acc-trigger" type="button">
-            <span>Preciso ser especialista em IA para acompanhar?</span>
+            <span>Os cursos têm garantia?</span>
             <span class="acc-plus">+</span>
           </button>
           <div class="acc-panel">
-            <p>Não. Se você já desenvolve software no dia a dia (back-end, front-end ou full stack), consegue acompanhar e aplicar tudo passo a passo.</p>
-          </div>
-        </div>
-
-        <div class="acc-item">
-          <button class="acc-trigger" type="button">
-            <span>E se eu não gostar do curso?</span>
-            <span class="acc-plus">+</span>
-          </button>
-          <div class="acc-panel">
-            <p>Você tem 7 dias de garantia incondicional. Se achar que não faz sentido para o seu momento, basta solicitar o reembolso integral direto na plataforma.</p>
+            <p>Sim, todos os cursos contam com garantia incondicional de 7 dias após a liberação do acesso.</p>
           </div>
         </div>
       </div>
     </div>
   </section>
 
-  <!-- Rodapé -->
   <footer class="footer">
-    <div class="container footer-inner">
+    <div class="container">
       <p>© <span id="year"></span> Time Agêntico.dev · James Jano. Todos os direitos reservados.</p>
-      <p class="footer-sub">Este site não é afiliado ao GitHub, Microsoft, Atlassian ou Cursor.</p>
     </div>
   </footer>
 
