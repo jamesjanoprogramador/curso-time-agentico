@@ -770,6 +770,16 @@ body {
   display: block;
 }
 
+.formacao {
+  list-style: none;
+  display: flex;
+  flex-direction: column;
+  gap: 0.45rem;
+  margin-top: 0.9rem;
+  font-size: 0.92rem;
+  color: var(--text);
+}
+
 .instructor-role {
   color: var(--accent);
   font-weight: 600;
