@@ -157,37 +157,60 @@ function startSimulation() {
     while (terminal.children.length > MAX_LINES) terminal.firstChild.remove();
   };
 
+  const replay = document.getElementById("sim-replay");
+  let running = false;
+
   const run = async () => {
-    while (true) {
-      terminal.innerHTML = "";
-      steps.forEach((s) => s.classList.remove("active", "done", "coordinating"));
-      bar.style.width = "0%";
-      status.classList.remove("ready");
-      status.innerHTML = '<span class="pulse"></span>executando';
+    if (running) return;
+    running = true;
+    if (replay) replay.hidden = true;
 
-      for (let i = 0; i < steps.length; i++) {
-        steps[i].classList.add("active");
-        for (const html of SIM_SCRIPT[i]) {
-          await addLine(html);
-          await wait(350);
-        }
-        steps[i].classList.remove("active");
-        // o orquestrador fica coordenando enquanto os agentes trabalham
-        steps[i].classList.add(i === 0 ? "coordinating" : "done");
-        bar.style.width = `${((i + 1) / steps.length) * 100}%`;
-        await wait(300);
+    terminal.innerHTML = "";
+    steps.forEach((s) => s.classList.remove("active", "done", "coordinating"));
+    bar.style.width = "0%";
+    status.classList.remove("ready");
+    status.innerHTML = '<span class="pulse"></span>executando';
+
+    for (let i = 0; i < steps.length; i++) {
+      steps[i].classList.add("active");
+      for (const html of SIM_SCRIPT[i]) {
+        await addLine(html);
+        await wait(350);
       }
-
-      steps[0].classList.remove("coordinating");
-      steps[0].classList.add("done");
-      await addLine('<span class="o">$</span> orquestrador: 5/5 gates aprovados · aguardando revisão humana');
-      status.classList.add("ready");
-      status.innerHTML = '<span class="pulse"></span>MR pronto';
-      await wait(3500);
+      steps[i].classList.remove("active");
+      // o orquestrador fica coordenando enquanto os agentes trabalham
+      steps[i].classList.add(i === 0 ? "coordinating" : "done");
+      bar.style.width = `${((i + 1) / steps.length) * 100}%`;
+      await wait(300);
     }
+
+    steps[0].classList.remove("coordinating");
+    steps[0].classList.add("done");
+    await addLine('<span class="o">$</span> orquestrador: 5/5 gates aprovados · aguardando revisão humana');
+    status.classList.add("ready");
+    status.innerHTML = '<span class="pulse"></span>MR pronto';
+
+    running = false;
+    if (replay) replay.hidden = false;
   };
 
-  run();
+  if (replay) replay.addEventListener("click", run);
+
+  // só roda quando a simulação aparece na tela
+  if (!("IntersectionObserver" in window)) {
+    run();
+    return;
+  }
+  const observer = new IntersectionObserver(
+    (entries) => {
+      if (entries.some((e) => e.isIntersecting)) {
+        observer.disconnect();
+        run();
+      }
+    },
+    { threshold: 0.3 }
+  );
+  observer.observe(terminal);
 }
 
 function escapeHtml(str) {

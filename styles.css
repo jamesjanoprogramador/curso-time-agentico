@@ -451,6 +451,46 @@ body {
 
 .sim-line .o { color: #c084fc; }
 
+.hero-grid > *,
+.workflow-card,
+.sim-terminal {
+  min-width: 0;
+}
+
+.sim-replay {
+  align-self: center;
+  background: rgba(192, 132, 252, 0.12);
+  border: 1px solid rgba(192, 132, 252, 0.5);
+  color: #e9d5ff;
+  font: inherit;
+  font-size: 0.82rem;
+  font-weight: 600;
+  padding: 0.45rem 1rem;
+  border-radius: 999px;
+  cursor: pointer;
+}
+
+.sim-replay[hidden] {
+  display: none;
+}
+
+@media (max-width: 600px) {
+  .step.active {
+    transform: none;
+  }
+
+  .step-tag {
+    padding-right: 6.5rem;
+  }
+
+  .workflow-title {
+    overflow: hidden;
+    text-overflow: ellipsis;
+    white-space: nowrap;
+    min-width: 0;
+  }
+}
+
 /* Seção do Orquestrador */
 .orchestrator-grid {
   display: grid;
