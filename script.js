@@ -49,7 +49,48 @@ document.addEventListener("DOMContentLoaded", () => {
   if (yearEl) yearEl.textContent = new Date().getFullYear();
 
   startSimulation();
+  initReveal();
+  initCardSpotlight();
 });
+
+// Elementos .reveal aparecem ao entrar na tela
+function initReveal() {
+  const items = document.querySelectorAll(".reveal");
+  if (!items.length) return;
+
+  if (!("IntersectionObserver" in window)) {
+    items.forEach((el) => el.classList.add("visible"));
+    return;
+  }
+
+  const observer = new IntersectionObserver(
+    (entries) => {
+      entries.forEach((entry) => {
+        if (entry.isIntersecting) {
+          entry.target.classList.add("visible");
+          observer.unobserve(entry.target);
+        }
+      });
+    },
+    { threshold: 0.12 }
+  );
+
+  items.forEach((el, i) => {
+    el.style.transitionDelay = `${Math.min(i % 4, 3) * 80}ms`;
+    observer.observe(el);
+  });
+}
+
+// Brilho dos cards de vidro acompanha o mouse
+function initCardSpotlight() {
+  document.querySelectorAll(".glass-card").forEach((card) => {
+    card.addEventListener("pointermove", (e) => {
+      const rect = card.getBoundingClientRect();
+      card.style.setProperty("--mx", `${e.clientX - rect.left}px`);
+      card.style.setProperty("--my", `${e.clientY - rect.top}px`);
+    });
+  });
+}
 
 // ============================================================
 // SIMULAÇÃO DO TIME AGÊNTICO (hero)
@@ -92,7 +133,7 @@ function startSimulation() {
   const terminal = document.getElementById("sim-terminal");
   const bar = document.getElementById("sim-bar");
   const status = document.getElementById("sim-status");
-  if (!steps.length || !terminal) return;
+  if (!steps.length || !terminal || !bar || !status) return;
 
   const reduced = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
   const wait = (ms) => new Promise((r) => setTimeout(r, reduced ? 0 : ms));

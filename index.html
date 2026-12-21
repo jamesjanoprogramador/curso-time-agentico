@@ -4,22 +4,23 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Time Agêntico.dev — Cursos Práticos de Engenharia de Software com IA</title>
-  <meta name="description" content="Trilha completa de cursos práticos com James Jano: Time Agêntico com Orquestrador, Java & Spring Boot com IA Avançada, Aplicativos Móveis com IA e MCP na Prática." />
+  <meta name="description" content="Trilha de cursos práticos com James Jano: Time Agêntico com Orquestrador, Java & Spring Boot com IA Avançada, Aplicativos Móveis com IA e MCP na Prática." />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
   <link rel="stylesheet" href="styles.css" />
+  <link rel="stylesheet" href="hub.css" />
 </head>
-<body>
-  <div class="topbar">
-    <div class="container topbar-inner">
-      <span class="topbar-badge">ACADEMIA</span>
-      <span>Trilha completa de Engenharia com IA · Lista de espera aberta com condição especial</span>
-    </div>
+<body class="hub">
+  <div class="bg-blobs" aria-hidden="true">
+    <div class="blob blob-1"></div>
+    <div class="blob blob-2"></div>
+    <div class="blob blob-3"></div>
   </div>
+  <div class="bg-grid" aria-hidden="true"></div>
 
-  <header class="header">
-    <div class="container header-inner">
+  <header class="glass-header glass">
+    <div class="header-inner">
       <a href="index.html" class="brand">
         <span class="brand-dot"></span>
         <span>Time Agêntico<strong>.dev</strong></span>
@@ -34,229 +35,220 @@
     </div>
   </header>
 
-  <section class="hub-hero">
-    <div class="container">
-      <div class="eyebrow">Cursos práticos para desenvolvedores e tech leads</div>
-      <h1>Domine <span>Engenharia de Software com IA</span> no ambiente real de trabalho</h1>
-      <p class="hero-sub">
-        Quatro formações diretas ao ponto — sem enrolação e sem hype — para você construir times agênticos com orquestrador,
-        sistemas Java com IA avançada, aplicativos móveis e integrações MCP seguras.
-      </p>
-      <div class="hero-actions">
-        <a href="#cursos" class="btn btn-lg btn-primary">Explorar os 4 cursos</a>
-        <a href="#combo" class="btn btn-lg btn-ghost">Ver Combo Completo</a>
-      </div>
-    </div>
-  </section>
+  <main>
+    <!-- Hero -->
+    <section class="hub-hero2">
+      <div class="container">
+        <div class="pill glass reveal"><span class="pill-dot"></span>Lista de espera aberta · condição de lançamento</div>
+        <h1 class="reveal">Domine <span class="gradient-text">Engenharia de Software com IA</span> no trabalho real</h1>
+        <p class="hero-sub reveal">
+          Quatro formações práticas, sem enrolação e sem hype: times agênticos com orquestrador,
+          Java com IA avançada, aplicativos móveis e integrações MCP seguras.
+        </p>
+        <div class="hero-actions reveal">
+          <a href="#cursos" class="btn btn-lg btn-primary">Explorar os cursos</a>
+          <a href="#combo" class="btn btn-lg btn-glass">Ver Combo Completo</a>
+        </div>
 
-  <!-- Catálogo dos 4 cursos -->
-  <section id="cursos" class="section section-alt">
-    <div class="container">
-      <div class="section-head">
-        <h2>Escolha sua formação</h2>
-        <p>Cada curso tem foco 100% prático, templates prontos e aplicação imediata no dia a dia.</p>
+        <div class="hub-stats">
+          <div class="hub-stat glass reveal"><strong>4</strong><span>cursos práticos</span></div>
+          <div class="hub-stat glass reveal"><strong>20</strong><span>módulos</span></div>
+          <div class="hub-stat glass reveal"><strong>13+</strong><span>anos de mercado</span></div>
+          <div class="hub-stat glass reveal"><strong>7 dias</strong><span>de garantia</span></div>
+        </div>
       </div>
+    </section>
 
-      <div class="courses-grid">
-        <!-- Curso 1 -->
-        <article class="course-card featured">
-          <div>
-            <div class="course-meta">
-              <span class="tag">Mais procurado</span>
-              <span class="course-level">6 módulos · Do Card ao MR</span>
+    <!-- Cursos -->
+    <section id="cursos" class="hub-section">
+      <div class="container">
+        <div class="section-head reveal">
+          <h2>Escolha sua formação</h2>
+          <p>Foco 100% prático, templates prontos e aplicação imediata no dia a dia.</p>
+        </div>
+
+        <div class="glass-grid">
+          <!-- Time Agêntico -->
+          <article class="glass-card glass is-featured reveal" style="--accent:#a855f7">
+            <span class="ribbon">MAIS PROCURADO</span>
+            <div class="card-top">
+              <div class="course-icon">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="5" r="2.5"/><circle cx="5" cy="18" r="2.5"/><circle cx="19" cy="18" r="2.5"/><path d="M12 7.5v4M12 11.5l-5.5 4.5M12 11.5l5.5 4.5"/></svg>
+              </div>
+              <span class="glass-tag">Agentes + Orquestrador</span>
             </div>
-            <h3>Time Agêntico na Prática (com Orquestrador)</h3>
-            <p>
-              Estruture agentes por papel (PO, Refinador, Arquiteto, Dev, QA, Revisor) e o orquestrador
-              que coordena tudo com gates e aprovação humana.
-            </p>
+            <div>
+              <h3>Time Agêntico na Prática</h3>
+              <p>Agentes por papel (PO, Refinador, Arquiteto, Dev, QA e Revisor) e o orquestrador que coordena tudo do card ao MR.</p>
+            </div>
             <ul class="course-topics">
               <li>Orquestrador com classificação, estado e gates</li>
               <li>AGENTS.md, Constituição, Skills e governança</li>
               <li>Fluxo completo do Card ao Merge Request</li>
             </ul>
-          </div>
-          <div class="course-footer">
-            <div class="course-price">
-              <strong>12x de R$ 39,90</strong>
-              <span>ou R$ 397,00 à vista</span>
+            <div class="card-bottom">
+              <div class="card-price"><strong>12x R$ 39,90</strong><span class="card-meta">6 módulos · R$ 397 à vista</span></div>
+              <a href="time-agentico.html" class="btn btn-sm btn-accent">Ver curso</a>
             </div>
-            <div class="course-btns">
-              <a href="time-agentico.html" class="btn btn-sm btn-primary">Ver detalhes</a>
-            </div>
-          </div>
-        </article>
+          </article>
 
-        <!-- Curso 2 -->
-        <article class="course-card">
-          <div>
-            <div class="course-meta">
-              <span class="tag">Back-end Enterprise</span>
-              <span class="course-level">5 módulos · Java 21 + Spring AI</span>
+          <!-- Java + IA -->
+          <article class="glass-card glass reveal" style="--accent:#f97316">
+            <div class="card-top">
+              <div class="course-icon">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M6 9h10v5a4 4 0 0 1-4 4h-2a4 4 0 0 1-4-4V9Z"/><path d="M16 10h1.5a2 2 0 0 1 0 4H16"/><path d="M9 3c0 1.5 1.5 1.5 1.5 3M12.5 3c0 1.5 1.5 1.5 1.5 3"/><path d="M5 21h12"/></svg>
+              </div>
+              <span class="glass-tag">Back-end Enterprise</span>
             </div>
-            <h3>Desenvolvimento Java &amp; Spring Boot com IA Avançada</h3>
-            <p>
-              Construa serviços Java com IA em produção: Spring AI, RAG com PostgreSQL/pgvector,
-              Function Calling (Tools), guardrails, testes e observabilidade.
-            </p>
+            <div>
+              <h3>Java &amp; Spring Boot com IA Avançada</h3>
+              <p>Serviços Java com IA em produção: Spring AI, RAG com PostgreSQL/pgvector, Tools, guardrails, testes e observabilidade.</p>
+            </div>
             <ul class="course-topics">
-              <li>Spring AI com Structured Output e modelos locais/cloud</li>
-              <li>RAG real com pgvector e citações verificáveis</li>
+              <li>Spring AI com Structured Output</li>
+              <li>RAG real com pgvector e fontes verificáveis</li>
               <li>Tools, JUnit, controle de custo e Grafana</li>
             </ul>
-          </div>
-          <div class="course-footer">
-            <div class="course-price">
-              <strong>12x de R$ 39,90</strong>
-              <span>ou R$ 397,00 à vista</span>
+            <div class="card-bottom">
+              <div class="card-price"><strong>12x R$ 39,90</strong><span class="card-meta">5 módulos · R$ 397 à vista</span></div>
+              <a href="java-ia.html" class="btn btn-sm btn-accent">Ver curso</a>
             </div>
-            <div class="course-btns">
-              <a href="java-ia.html" class="btn btn-sm btn-primary">Ver detalhes</a>
-            </div>
-          </div>
-        </article>
+          </article>
 
-        <!-- Curso 3 -->
-        <article class="course-card">
-          <div>
-            <div class="course-meta">
-              <span class="tag">Android &amp; iOS</span>
-              <span class="course-level">5 módulos · Do zero às lojas</span>
+          <!-- Mobile -->
+          <article class="glass-card glass reveal" style="--accent:#22c55e">
+            <div class="card-top">
+              <div class="course-icon">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="6" y="2.5" width="12" height="19" rx="2.5"/><path d="M10.5 18.5h3"/></svg>
+              </div>
+              <span class="glass-tag">Android &amp; iOS</span>
             </div>
-            <h3>Desenvolvimento de Aplicativos Móveis com IA</h3>
-            <p>
-              Crie, teste e publique apps profissionais para Android e iOS acelerando telas,
-              integração com APIs, autenticação e recursos nativos com IA.
-            </p>
+            <div>
+              <h3>Aplicativos Móveis com IA</h3>
+              <p>Crie, teste e publique apps profissionais para Android e iOS, acelerando telas, APIs, autenticação e recursos nativos com IA.</p>
+            </div>
             <ul class="course-topics">
-              <li>Arquitetura mobile, navegação e offline-first</li>
-              <li>Login seguro (JWT/OAuth2), push e câmera</li>
-              <li>Build assinado e publicação na Play Store e App Store</li>
+              <li>Arquitetura mobile e offline-first</li>
+              <li>Login seguro, push, câmera e geolocalização</li>
+              <li>Publicação na Play Store e App Store</li>
             </ul>
-          </div>
-          <div class="course-footer">
-            <div class="course-price">
-              <strong>12x de R$ 39,90</strong>
-              <span>ou R$ 397,00 à vista</span>
+            <div class="card-bottom">
+              <div class="card-price"><strong>12x R$ 39,90</strong><span class="card-meta">5 módulos · R$ 397 à vista</span></div>
+              <a href="mobile-ia.html" class="btn btn-sm btn-accent">Ver curso</a>
             </div>
-            <div class="course-btns">
-              <a href="mobile-ia.html" class="btn btn-sm btn-primary">Ver detalhes</a>
-            </div>
-          </div>
-        </article>
+          </article>
 
-        <!-- Curso 4 -->
-        <article class="course-card">
-          <div>
-            <div class="course-meta">
-              <span class="tag">Integrações</span>
-              <span class="course-level">4 módulos · Model Context Protocol</span>
+          <!-- MCP -->
+          <article class="glass-card glass reveal" style="--accent:#06b6d4">
+            <div class="card-top">
+              <div class="course-icon">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 7V3M15 7V3"/><path d="M7 7h10v4a5 5 0 0 1-10 0V7Z"/><path d="M12 16v5"/></svg>
+              </div>
+              <span class="glass-tag">Integrações</span>
             </div>
-            <h3>MCP na Prática: Conectando IA a Jira, Git e APIs</h3>
-            <p>
-              Configure e desenvolva seus próprios servidores MCP seguros para integrar agentes
-              ao Jira, Confluence, GitLab/GitHub, bancos e APIs corporativas.
-            </p>
+            <div>
+              <h3>MCP na Prática</h3>
+              <p>Conecte seus agentes de IA ao Jira, Confluence, GitLab/GitHub, bancos e APIs internas com servidores MCP seguros.</p>
+            </div>
             <ul class="course-topics">
-              <li>Jira, Confluence, GitLab e GitHub sem versionar tokens</li>
-              <li>Criação do seu próprio servidor MCP do zero</li>
-              <li>Permissões mínimas e confirmação humana em escritas</li>
+              <li>Jira, GitLab e GitHub sem versionar tokens</li>
+              <li>Seu próprio servidor MCP do zero</li>
+              <li>Permissões mínimas e confirmação humana</li>
             </ul>
-          </div>
-          <div class="course-footer">
-            <div class="course-price">
-              <strong>12x de R$ 29,90</strong>
-              <span>ou R$ 297,00 à vista</span>
+            <div class="card-bottom">
+              <div class="card-price"><strong>12x R$ 29,90</strong><span class="card-meta">4 módulos · R$ 297 à vista</span></div>
+              <a href="mcp-pratica.html" class="btn btn-sm btn-accent">Ver curso</a>
             </div>
-            <div class="course-btns">
-              <a href="mcp-pratica.html" class="btn btn-sm btn-primary">Ver detalhes</a>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Combo -->
+    <section id="combo" class="hub-section">
+      <div class="container">
+        <div class="combo-wrap reveal">
+          <div class="combo-inner">
+            <div>
+              <div class="eyebrow">Melhor custo-benefício</div>
+              <h2 style="font-size:clamp(1.6rem,3vw,2.3rem);line-height:1.2">Combo Trilha Completa: os 4 cursos</h2>
+              <ul class="pricing-list">
+                <li>Time Agêntico na Prática (com Orquestrador)</li>
+                <li>Java &amp; Spring Boot com IA Avançada</li>
+                <li>Aplicativos Móveis com IA</li>
+                <li>MCP na Prática</li>
+                <li>Todos os templates, bônus, atualizações e garantia de 7 dias</li>
+              </ul>
+            </div>
+            <div class="combo-price glass">
+              <div class="price-old">De R$ 1.488,00</div>
+              <div class="price-main"><span>12x de</span> R$ 89,90</div>
+              <div class="price-cash">ou R$ 897,00 à vista</div>
+              <a href="#" class="btn btn-lg btn-primary btn-block js-checkout" data-course="combo" data-title="Combo Trilha Completa (4 Cursos)">Quero o Combo Completo</a>
+              <p class="secure-note">Atendimento direto no WhatsApp · pré-venda</p>
             </div>
           </div>
-        </article>
+        </div>
       </div>
-    </div>
-  </section>
+    </section>
 
-  <!-- Combo -->
-  <section id="combo" class="section">
-    <div class="container">
-      <div class="pricing-card">
-        <div class="pricing-left">
-          <div class="eyebrow">Melhor custo-benefício</div>
-          <h2>Combo Trilha Completa (4 Cursos)</h2>
-          <ul class="pricing-list">
-            <li>Time Agêntico na Prática (com Orquestrador)</li>
-            <li>Desenvolvimento Java &amp; Spring Boot com IA Avançada</li>
-            <li>Desenvolvimento de Aplicativos Móveis com IA</li>
-            <li>MCP na Prática: Conectando IA a Jira, Git e APIs</li>
-            <li>Todos os templates, bônus, atualizações e garantia de 7 dias</li>
-          </ul>
-        </div>
-        <div class="pricing-right">
-          <div class="price-old">De R$ 1.488,00</div>
-          <div class="price-main"><span>12x de</span> R$ 89,90</div>
-          <div class="price-cash">ou R$ 897,00 à vista · Lista de espera aberta</div>
-          <a href="#" class="btn btn-lg btn-primary btn-block js-checkout" data-course="combo" data-title="Combo Trilha Completa (4 Cursos)">Quero o Combo Completo</a>
-          <p class="secure-note">Atendimento direto no WhatsApp · Condição de pré-venda</p>
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <!-- Instrutor -->
-  <section id="instrutor" class="section section-alt">
-    <div class="container instructor-box">
-      <div class="instructor-avatar">JJ</div>
-      <div>
-        <div class="eyebrow">Quem vai te ensinar</div>
-        <h2>James Jano</h2>
-        <p class="instructor-role">Senior Full Stack Engineer &amp; Tech Lead · 13+ anos em sistemas corporativos de alta criticidade</p>
-        <p>
-          Atua há mais de uma década em grandes operações de seguros, finanças, saúde e setor público.
-          Especialista em Java/Spring Boot, arquitetura full stack, aplicativos móveis e engenharia com agentes de IA
-          aplicada em ambiente real de trabalho.
-        </p>
-      </div>
-    </div>
-  </section>
-
-  <!-- FAQ -->
-  <section id="faq" class="section">
-    <div class="container">
-      <div class="section-head">
-        <h2>Perguntas frequentes</h2>
-      </div>
-      <div class="accordion">
-        <div class="acc-item">
-          <button class="acc-trigger" type="button">
-            <span>Posso comprar apenas um curso ou precisa ser o combo?</span>
-            <span class="acc-plus">+</span>
-          </button>
-          <div class="acc-panel">
-            <p>Você pode escolher qualquer curso individualmente ou levar os 4 juntos no Combo Trilha Completa com desconto.</p>
-          </div>
-        </div>
-        <div class="acc-item">
-          <button class="acc-trigger" type="button">
-            <span>Como funciona a lista de espera pelo WhatsApp?</span>
-            <span class="acc-plus">+</span>
-          </button>
-          <div class="acc-panel">
-            <p>Ao clicar no botão, você fala direto comigo no WhatsApp para garantir prioridade na abertura da turma e condição de lançamento.</p>
-          </div>
-        </div>
-        <div class="acc-item">
-          <button class="acc-trigger" type="button">
-            <span>Os cursos têm garantia?</span>
-            <span class="acc-plus">+</span>
-          </button>
-          <div class="acc-panel">
-            <p>Sim, todos os cursos contam com garantia incondicional de 7 dias após a liberação do acesso.</p>
+    <!-- Instrutor -->
+    <section id="instrutor" class="hub-section">
+      <div class="container">
+        <div class="glass-instructor glass reveal">
+          <div class="instructor-avatar">JJ</div>
+          <div>
+            <div class="eyebrow">Quem vai te ensinar</div>
+            <h2>James Jano</h2>
+            <p class="instructor-role">Senior Full Stack Engineer &amp; Tech Lead · 13+ anos em sistemas corporativos de alta criticidade</p>
+            <p style="color:var(--muted)">
+              Atua há mais de uma década em grandes operações de seguros, finanças, saúde e setor público.
+              Especialista em Java/Spring Boot, arquitetura full stack, aplicativos móveis e engenharia com agentes de IA
+              aplicada no trabalho real.
+            </p>
           </div>
         </div>
       </div>
-    </div>
-  </section>
+    </section>
+
+    <!-- FAQ -->
+    <section id="faq" class="hub-section">
+      <div class="container">
+        <div class="section-head reveal">
+          <h2>Perguntas frequentes</h2>
+        </div>
+        <div class="accordion reveal">
+          <div class="acc-item">
+            <button class="acc-trigger" type="button">
+              <span>Posso comprar só um curso ou precisa ser o combo?</span>
+              <span class="acc-plus">+</span>
+            </button>
+            <div class="acc-panel">
+              <p>Você pode escolher qualquer curso individualmente ou levar os 4 juntos no Combo com desconto.</p>
+            </div>
+          </div>
+          <div class="acc-item">
+            <button class="acc-trigger" type="button">
+              <span>Como funciona a lista de espera pelo WhatsApp?</span>
+              <span class="acc-plus">+</span>
+            </button>
+            <div class="acc-panel">
+              <p>Ao clicar no botão, você fala direto comigo no WhatsApp e garante prioridade na abertura da turma com a condição de lançamento.</p>
+            </div>
+          </div>
+          <div class="acc-item">
+            <button class="acc-trigger" type="button">
+              <span>Os cursos têm garantia?</span>
+              <span class="acc-plus">+</span>
+            </button>
+            <div class="acc-panel">
+              <p>Sim. Todos os cursos têm garantia incondicional de 7 dias após a liberação do acesso.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
 
   <footer class="footer">
     <div class="container">
