@@ -1,0 +1,137 @@
+// ============================================================
+// CONFIGURAÇÃO DO CHECKOUT
+// TEMPORÁRIO: botões levam para o WhatsApp (lista de espera).
+// Quando criar o produto na Hotmart/Kiwify/Eduzz, troque por esse link:
+// const CHECKOUT_URL = "https://pay.kiwify.com.br/SEU-LINK-REAL";
+// ============================================================
+const CHECKOUT_URL =
+  "https://wa.me/5585988587576?text=" +
+  encodeURIComponent("Olá! Quero entrar na lista de espera do curso Time Agêntico na Prática.");
+
+document.addEventListener("DOMContentLoaded", () => {
+  // Atualiza todos os botões de checkout
+  document.querySelectorAll(".js-checkout").forEach((btn) => {
+    btn.setAttribute("href", CHECKOUT_URL);
+    btn.setAttribute("target", "_blank");
+    btn.setAttribute("rel", "noopener noreferrer");
+  });
+
+  // Accordion (grade curricular e FAQ)
+  document.querySelectorAll(".acc-trigger").forEach((trigger) => {
+    trigger.addEventListener("click", () => {
+      const item = trigger.closest(".acc-item");
+      const isOpen = item.classList.contains("open");
+      item.classList.toggle("open", !isOpen);
+      const icon = trigger.querySelector(".acc-plus");
+      if (icon) icon.textContent = isOpen ? "+" : "−";
+    });
+  });
+
+  // Ano automático no rodapé
+  const yearEl = document.getElementById("year");
+  if (yearEl) yearEl.textContent = new Date().getFullYear();
+
+  startSimulation();
+});
+
+// ============================================================
+// SIMULAÇÃO DO TIME AGÊNTICO (hero)
+// ============================================================
+const SIM_SCRIPT = [
+  [
+    '<span class="o">$</span> orquestrador --ideia "exportar extrato em PDF"',
+    '<span class="o">›</span> tipo: ideia sem card → fluxo completo (5 agentes)',
+    '<span class="o">›</span> gates + aprovação humana ativados',
+  ],
+  [
+    '<span class="p">$</span> po-agent --ideia "exportar extrato em PDF"',
+    "› história gerada: Como cliente, quero exportar...",
+    '<span class="ok">✓</span> 4 critérios de aceite · INVEST validado',
+  ],
+  [
+    '<span class="p">$</span> refinador --card PROJ-142',
+    '<span class="warn">!</span> borda: extrato vazio e período &gt; 12 meses',
+    '<span class="ok">✓</span> estimativa: M · 2 perguntas ao PO',
+  ],
+  [
+    '<span class="p">$</span> arquiteto --plano PROJ-142',
+    "› impacto: api-extrato, spa-cliente (2 repos)",
+    '<span class="ok">✓</span> contrato GET /extratos/{id}/pdf definido',
+  ],
+  [
+    '<span class="p">$</span> dev-agent && qa-agent --aceite PROJ-142',
+    "› 6 arquivos alterados · 14 testes criados",
+    '<span class="ok">✓</span> testes: 14 passed · cobertura 87%',
+  ],
+  [
+    '<span class="p">$</span> revisor-mr --mr !318',
+    "› diff × card × checklist: 12/12 itens",
+    '<span class="ok">✓ MR pronto para revisão humana</span>',
+  ],
+];
+
+function startSimulation() {
+  const steps = document.querySelectorAll(".step[data-step]");
+  const terminal = document.getElementById("sim-terminal");
+  const bar = document.getElementById("sim-bar");
+  const status = document.getElementById("sim-status");
+  if (!steps.length || !terminal) return;
+
+  const reduced = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+  const wait = (ms) => new Promise((r) => setTimeout(r, reduced ? 0 : ms));
+  const MAX_LINES = 6;
+
+  const addLine = async (html) => {
+    const line = document.createElement("div");
+    line.className = "sim-line";
+    terminal.appendChild(line);
+
+    // efeito de digitação só no texto, mantendo as tags coloridas
+    const tmp = document.createElement("div");
+    tmp.innerHTML = html;
+    const plain = tmp.textContent;
+    for (let i = 1; i <= plain.length; i += 2) {
+      line.innerHTML = escapeHtml(plain.slice(0, i)) + '<span class="cursor"></span>';
+      await wait(14);
+    }
+    line.innerHTML = html;
+
+    while (terminal.children.length > MAX_LINES) terminal.firstChild.remove();
+  };
+
+  const run = async () => {
+    while (true) {
+      terminal.innerHTML = "";
+      steps.forEach((s) => s.classList.remove("active", "done", "coordinating"));
+      bar.style.width = "0%";
+      status.classList.remove("ready");
+      status.innerHTML = '<span class="pulse"></span>executando';
+
+      for (let i = 0; i < steps.length; i++) {
+        steps[i].classList.add("active");
+        for (const html of SIM_SCRIPT[i]) {
+          await addLine(html);
+          await wait(350);
+        }
+        steps[i].classList.remove("active");
+        // o orquestrador fica coordenando enquanto os agentes trabalham
+        steps[i].classList.add(i === 0 ? "coordinating" : "done");
+        bar.style.width = `${((i + 1) / steps.length) * 100}%`;
+        await wait(300);
+      }
+
+      steps[0].classList.remove("coordinating");
+      steps[0].classList.add("done");
+      await addLine('<span class="o">$</span> orquestrador: 5/5 gates aprovados · aguardando revisão humana');
+      status.classList.add("ready");
+      status.innerHTML = '<span class="pulse"></span>MR pronto';
+      await wait(3500);
+    }
+  };
+
+  run();
+}
+
+function escapeHtml(str) {
+  return str.replace(/[&<>"]/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[c]));
+}
